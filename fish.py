@@ -7,4 +7,4 @@ class Fish(Animal):
 
     # Método para nadar
     def swim(self):
-        print(f"{self.name} el pez está nadando en el mar 🐟")
+        print(f"{self.name} el pez está nadando en el mar ")

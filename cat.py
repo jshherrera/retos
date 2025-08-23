@@ -7,4 +7,4 @@ class Cat(Animal):
 
     # Método para que el gato duerma
     def sleep(self):
-        print(f"{self.name} el gato está tomando una siesta ")
+        print(f"{self.name} está tomando una siesta en el sofa ")
