@@ -7,4 +7,4 @@ class Parrot(Bird):
 
     # Método para hablar
     def talk(self, phrase):
-        print(f"{self.name} el loro dice: '{phrase}' ")
+        print(f"{self.name} el loro dice: {phrase} ")
