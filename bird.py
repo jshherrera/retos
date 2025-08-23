@@ -1,10 +1,8 @@
 from animal import Animal
 
-# Clase Bird que hereda de Animal
 class Bird(Animal):
-    def __init__(self, name, age, species="Ave"):
-        super().__init__(name, age, species)
+    def fly(self):
+        print(f"{self.name} está volando.")
 
-    # Método para migrar
-    def migrate(self):
-        print(f"{self.name} el ave está migrando a otro lugar ")
+    def migrate(self, destination):
+        print(f"{self.name} está migrando hacia {destination}.")
